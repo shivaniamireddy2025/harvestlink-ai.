@@ -1,0 +1,6 @@
+{
+  "name": "HarvestLink AI",
+  "description": "AI-powered farm-to-table and regenerative sustainability marketplace connecting local farmers directly with buyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
